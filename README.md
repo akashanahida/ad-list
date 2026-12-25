@@ -7,5 +7,5 @@
 [Link](https://raw.githubusercontent.com/akashanahida/ad-list/main/rules/dns.txt)  
 ---
 **DNS规则统计**
-规则总数: 370757  
-最后更新: 2026-12-26 03:40:17
+规则总数: 370391  
+最后更新: 2026-12-26 07:49:08
